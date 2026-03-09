@@ -1,0 +1,13 @@
+{% extends 'base_generic.html' %}
+{% block title %}Lista de Coches{% endblock %}
+{% block content %}
+    <h2>Lista de Coches</h2>
+    <p>Esta es la página de lista de coches.</p>
+    {% for coche in lista_coches %}
+    <ul>
+        <li>{{ coche.nombre }}: {{ coche.marca }}, {{ coche.modelo }}, {{ coche.año }}</li>
+    </ul>
+    {% empty %}
+        <li>No hay coches disponibles.</li>
+    {% endfor %}
+{% endblock %}
